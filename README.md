@@ -19,4 +19,4 @@ Je suis étudiant en première année d'Informatique Décisionnelle et Science d
 Je me prépare pour mon stage d'été à la SRM en juin, où je mettrai en pratique mes connaissances en structuration de données et conception orientée objet.
 
 ## 📫 Me contacter
-- [El ouadi Mouad](https://www.linkedin.com/in/el-ouadi-mouad-211234370)
+- [El ouadi Mouad](https://www.linkedin.com/in/el-ouadi-mouad-211234370?utm_source=share_via&utm_content=profile&utm_medium=member_android)
